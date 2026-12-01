@@ -1,0 +1,11 @@
+# .github/metadata.yaml
+description: "OpenAI's Chat Completions wire format for Swift: requests, answers, tool calls and streamed chunks as types."
+topics:
+  - standards
+  - openai
+  - chat-completions
+  - llm
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
