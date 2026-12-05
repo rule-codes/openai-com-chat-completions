@@ -1,4 +1,4 @@
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension OpenAI.Chat.Completions {
     /// Why the model stopped (`finish_reason`). The reference gives the values named here; a value another

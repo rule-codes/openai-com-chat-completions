@@ -1,4 +1,4 @@
-public import RFC_3986
+public import IETF_RFC_3986
 
 extension OpenAI.Chat.Completions {
     /// Where the request goes. Other providers serve this format on another host and path.

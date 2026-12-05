@@ -28,8 +28,8 @@ let package = Package(
                 .product(name: "Byte", package: "byte"),
                 .product(name: "Cardinal", package: "cardinal"),
                 .product(name: "Ordinal", package: "ordinal"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
         .testTarget(
@@ -37,8 +37,8 @@ let package = Package(
             dependencies: [
                 .target(name: "OpenAI Chat Completions"),
                 .product(name: "Byte", package: "byte"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
     ],

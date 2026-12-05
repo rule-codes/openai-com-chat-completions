@@ -1,4 +1,4 @@
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension OpenAI.Chat.Completions.Tool {
     /// Which tool the model calls, if any.

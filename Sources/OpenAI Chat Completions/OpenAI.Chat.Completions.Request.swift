@@ -1,5 +1,5 @@
 public import Cardinal
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension OpenAI.Chat.Completions {
     /// The body of `POST /v1/chat/completions`.

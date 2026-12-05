@@ -1,4 +1,4 @@
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension OpenAI.Chat.Completions.Message {
     /// A message from the model: in a request, an earlier turn; in an answer, the choice's message.

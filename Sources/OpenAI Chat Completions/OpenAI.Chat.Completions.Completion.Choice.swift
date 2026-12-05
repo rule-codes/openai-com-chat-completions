@@ -1,5 +1,5 @@
 public import Ordinal
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension OpenAI.Chat.Completions.Completion {
     /// One of the answers the model gave.

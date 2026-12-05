@@ -1,5 +1,5 @@
 import OpenAI_Chat_Completions
-import RFC_8259
+import IETF_RFC_8259
 
 typealias Completions = OpenAI.Chat.Completions
 

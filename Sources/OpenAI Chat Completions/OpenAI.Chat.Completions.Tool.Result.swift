@@ -1,4 +1,4 @@
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension OpenAI.Chat.Completions.Tool {
     /// The result of one tool call: the content of a message with the role `tool`.

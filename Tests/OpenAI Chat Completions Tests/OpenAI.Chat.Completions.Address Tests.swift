@@ -1,5 +1,5 @@
 import OpenAI_Chat_Completions
-import RFC_3986
+import IETF_RFC_3986
 import Testing
 
 extension OpenAI.Chat.Completions.Address {
