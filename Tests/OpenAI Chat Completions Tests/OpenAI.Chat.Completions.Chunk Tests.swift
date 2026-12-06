@@ -1,5 +1,5 @@
-import OpenAI_Chat_Completions
 import IETF_RFC_8259
+import OpenAI_Chat_Completions
 import Testing
 
 extension OpenAI.Chat.Completions.Chunk {

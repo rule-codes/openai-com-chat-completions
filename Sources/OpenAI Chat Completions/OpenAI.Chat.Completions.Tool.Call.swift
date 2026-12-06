@@ -1,5 +1,5 @@
-import Ordinal
 public import IETF_RFC_8259
+import Ordinal
 
 extension OpenAI.Chat.Completions.Tool {
     /// One call of a function by the model.

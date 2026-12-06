@@ -1,5 +1,5 @@
-public import Ordinal
 public import IETF_RFC_8259
+public import Ordinal
 
 extension OpenAI.Chat.Completions.Chunk {
     /// The next piece of one of the answers.

@@ -1,7 +1,7 @@
 import Byte
 import Cardinal
-import Ordinal
 import IETF_RFC_8259
+import Ordinal
 
 extension OpenAI.Chat.Completions.Decode {
     /// The members of one JSON object, read by name. A null member reads as an absent one, and a member nobody
