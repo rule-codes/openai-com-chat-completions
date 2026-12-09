@@ -1,6 +1,6 @@
 # openai-com-chat-completions
 
-Use this package when you talk to a model through OpenAI's Chat Completions API, or through one of the many providers that serve the same format. It describes the wire format of `POST /v1/chat/completions` as OpenAI's API reference at https://platform.openai.com/docs/api-reference/chat gives it: the request, the answer, the streamed chunk and the error body, each read from and written to JSON through swift-rfc-8259. It names the address, the method and the key header. It does not send anything, and it does not split a stream into events: an HTTP client and a server-sent-events reader do that. Start from `OpenAI.Chat.Completions.Request`.
+Use this package when you talk to a model through OpenAI's Chat Completions API, or through one of the many providers that serve the same format. It describes the wire format of `POST /v1/chat/completions` as OpenAI's API reference at https://platform.openai.com/docs/api-reference/chat gives it: the request, the answer, the streamed chunk and the error body, each read from and written to JSON through ietf-rfc-8259. It names the address, the method and the key header. It does not send anything, and it does not split a stream into events: an HTTP client and a server-sent-events reader do that. Start from `OpenAI.Chat.Completions.Request`.
 
 ## Laws
 
